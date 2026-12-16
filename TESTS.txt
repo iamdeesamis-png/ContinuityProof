@@ -1,0 +1,31 @@
+test_audit_redacts_and_verifies (test_continuityproof.ContinuityProofTests.test_audit_redacts_and_verifies) ... ok
+test_audit_tamper_detected (test_continuityproof.ContinuityProofTests.test_audit_tamper_detected) ... ok
+test_backdated_evidence_rejected (test_continuityproof.ContinuityProofTests.test_backdated_evidence_rejected) ... ok
+test_board_backdated_event_detected (test_continuityproof.ContinuityProofTests.test_board_backdated_event_detected) ... ok
+test_board_genesis_to_head_valid (test_continuityproof.ContinuityProofTests.test_board_genesis_to_head_valid) ... ok
+test_board_hash_fork_detected (test_continuityproof.ContinuityProofTests.test_board_hash_fork_detected) ... ok
+test_board_sequence_gap_detected (test_continuityproof.ContinuityProofTests.test_board_sequence_gap_detected) ... ok
+test_broken_digest_link_detected (test_continuityproof.ContinuityProofTests.test_broken_digest_link_detected) ... ok
+test_downstream_block_propagation_passes (test_continuityproof.ContinuityProofTests.test_downstream_block_propagation_passes) ... ok
+test_exact_inventory_count_and_order (test_continuityproof.ContinuityProofTests.test_exact_inventory_count_and_order) ... ok
+test_fuzzed_digest_link_mismatches_fail_closed (test_continuityproof.ContinuityProofTests.test_fuzzed_digest_link_mismatches_fail_closed) ... ok
+test_fuzzed_manifest_rows_rejected (test_continuityproof.ContinuityProofTests.test_fuzzed_manifest_rows_rejected) ... ok
+test_live_evaluator_is_read_only_report_only (test_continuityproof.ContinuityProofTests.test_live_evaluator_is_read_only_report_only) ... ok
+test_manifest_drift_reports_exact_path_expected_actual (test_continuityproof.ContinuityProofTests.test_manifest_drift_reports_exact_path_expected_actual) ... ok
+test_manifest_missing_file_blocks (test_continuityproof.ContinuityProofTests.test_manifest_missing_file_blocks) ... ok
+test_manifest_pass_and_exact_file_digest (test_continuityproof.ContinuityProofTests.test_manifest_pass_and_exact_file_digest) ... ok
+test_manifest_path_traversal_rejected (test_continuityproof.ContinuityProofTests.test_manifest_path_traversal_rejected) ... ok
+test_missing_repo_completeness_gate_blocks (test_continuityproof.ContinuityProofTests.test_missing_repo_completeness_gate_blocks) ... ok
+test_modify_to_allow_elevation_rejected (test_continuityproof.ContinuityProofTests.test_modify_to_allow_elevation_rejected) ... ok
+test_offline_bundle_roundtrip (test_continuityproof.ContinuityProofTests.test_offline_bundle_roundtrip) ... ok
+test_offline_bundle_tamper_rejected (test_continuityproof.ContinuityProofTests.test_offline_bundle_tamper_rejected) ... ok
+test_plugin_live_verdict_reads_combined_decision (test_continuityproof.ContinuityProofTests.test_plugin_live_verdict_reads_combined_decision) ... ok
+test_roundtable_manifest_graph_link_passes (test_continuityproof.ContinuityProofTests.test_roundtable_manifest_graph_link_passes) ... ok
+test_stale_evidence_rejected (test_continuityproof.ContinuityProofTests.test_stale_evidence_rejected) ... ok
+test_temporal_chain_order_passes (test_continuityproof.ContinuityProofTests.test_temporal_chain_order_passes) ... ok
+test_verdict_elevation_block_to_allow_rejected (test_continuityproof.ContinuityProofTests.test_verdict_elevation_block_to_allow_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.129s
+
+OK

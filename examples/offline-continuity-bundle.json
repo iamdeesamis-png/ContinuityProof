@@ -1,0 +1,709 @@
+{
+  "audit_summary": {
+    "entries": 3,
+    "head": "35d51ab083a3cd45e9911275393d146425a60c39b87db75663a2400126933343",
+    "valid": true
+  },
+  "board": {
+    "board_chain_valid": true,
+    "board_markdown_items": 45,
+    "entries": 200,
+    "errors": [
+      "LIVE_LOG backdated timestamp at line 155"
+    ],
+    "head": "3c7bc1d7b9e3102959cc87eb0500b9bad5e530fd6ea749ea58942d1b9510c7e2",
+    "live_log_missing_repositories": [],
+    "live_log_present": true,
+    "live_log_sha256": "39664adca492250e1436966e54e65a1b87cac8610941d0ac5d988e17086db05f",
+    "live_log_timestamp_records": 23,
+    "status_matches": true,
+    "unparseable_timestamp_lines": [],
+    "valid": false
+  },
+  "bundle_sha256": "074c58203d69d0d7fd2f376648ad57b5c06c772464ab1ed05d745dd6e157000d",
+  "created_at": "2026-12-16T08:13:19.225831Z",
+  "decision_continuity": {
+    "decisions": {
+      "AuthorityProof": "BLOCK",
+      "BoundaryProof": "BLOCK",
+      "ExecutionProof": "BLOCK",
+      "PluginProof": "BLOCK",
+      "PolicyProof": "BLOCK",
+      "RoundTable": "BLOCK",
+      "TrustAnchorProof": "BLOCK",
+      "WitnessProof": "BLOCK"
+    },
+    "edges": [
+      {
+        "from": "RoundTable",
+        "to": "PluginProof"
+      },
+      {
+        "from": "RoundTable",
+        "to": "PolicyProof"
+      },
+      {
+        "from": "PluginProof",
+        "to": "PolicyProof"
+      },
+      {
+        "from": "RoundTable",
+        "to": "AuthorityProof"
+      },
+      {
+        "from": "PluginProof",
+        "to": "AuthorityProof"
+      },
+      {
+        "from": "PolicyProof",
+        "to": "AuthorityProof"
+      },
+      {
+        "from": "RoundTable",
+        "to": "ExecutionProof"
+      },
+      {
+        "from": "PluginProof",
+        "to": "ExecutionProof"
+      },
+      {
+        "from": "PolicyProof",
+        "to": "ExecutionProof"
+      },
+      {
+        "from": "AuthorityProof",
+        "to": "ExecutionProof"
+      },
+      {
+        "from": "RoundTable",
+        "to": "BoundaryProof"
+      },
+      {
+        "from": "PluginProof",
+        "to": "BoundaryProof"
+      },
+      {
+        "from": "PolicyProof",
+        "to": "BoundaryProof"
+      },
+      {
+        "from": "AuthorityProof",
+        "to": "BoundaryProof"
+      },
+      {
+        "from": "ExecutionProof",
+        "to": "BoundaryProof"
+      },
+      {
+        "from": "PolicyProof",
+        "to": "TrustAnchorProof"
+      },
+      {
+        "from": "AuthorityProof",
+        "to": "TrustAnchorProof"
+      },
+      {
+        "from": "ExecutionProof",
+        "to": "TrustAnchorProof"
+      },
+      {
+        "from": "BoundaryProof",
+        "to": "TrustAnchorProof"
+      },
+      {
+        "from": "AuthorityProof",
+        "to": "WitnessProof"
+      },
+      {
+        "from": "PolicyProof",
+        "to": "WitnessProof"
+      },
+      {
+        "from": "ExecutionProof",
+        "to": "WitnessProof"
+      },
+      {
+        "from": "BoundaryProof",
+        "to": "WitnessProof"
+      },
+      {
+        "from": "TrustAnchorProof",
+        "to": "WitnessProof"
+      }
+    ],
+    "valid": true,
+    "violations": []
+  },
+  "digest_continuity": {
+    "checks": [
+      {
+        "actual": "3af9a23ab6110228fa5d7e9d34ae8927324bb1f62f4f56ec406ec9dccc99f6df",
+        "expected": "3af9a23ab6110228fa5d7e9d34ae8927324bb1f62f4f56ec406ec9dccc99f6df",
+        "link": "RoundTable module manifest: GateProof",
+        "valid": true
+      },
+      {
+        "actual": "c82b63f5c6783407db540790db6bedd9cc2ce8a1313d1aae7ca064401a07872b",
+        "expected": "c82b63f5c6783407db540790db6bedd9cc2ce8a1313d1aae7ca064401a07872b",
+        "link": "RoundTable module manifest: TransportProof",
+        "valid": true
+      },
+      {
+        "actual": "fd67cfaf7d187e250f823970250b3395aec8b90e36caa5476bb7af144a7b821f",
+        "expected": "fd67cfaf7d187e250f823970250b3395aec8b90e36caa5476bb7af144a7b821f",
+        "link": "RoundTable module manifest: ApkProof",
+        "valid": true
+      },
+      {
+        "actual": "344063efedbf8af33f136e273479b1fcb138f050e0942753a222ffb7a7a66073",
+        "expected": "344063efedbf8af33f136e273479b1fcb138f050e0942753a222ffb7a7a66073",
+        "link": "RoundTable module manifest: CommsProof",
+        "valid": true
+      },
+      {
+        "actual": "b660796952169577b744aac302ace33cf43f017bfd47bb100c89d5551406b046",
+        "expected": "b660796952169577b744aac302ace33cf43f017bfd47bb100c89d5551406b046",
+        "link": "RoundTable module manifest: IdentityProof",
+        "valid": true
+      },
+      {
+        "actual": "a0f5efbb87e9c5c12d0a5414017a6e26012ea055e0e5417ffcf3237d3a7f9dd0",
+        "expected": "a0f5efbb87e9c5c12d0a5414017a6e26012ea055e0e5417ffcf3237d3a7f9dd0",
+        "link": "RoundTable module manifest: SignProof",
+        "valid": true
+      },
+      {
+        "actual": "316399d2df3e208ac34593b63d9d9a778f2beadfaa88e59b86dd3bbb9d308d52",
+        "expected": "316399d2df3e208ac34593b63d9d9a778f2beadfaa88e59b86dd3bbb9d308d52",
+        "link": "RoundTable module manifest: DependencyProof",
+        "valid": true
+      },
+      {
+        "actual": "babedaf848ec2cd964768cc87cd6fbfd162c307c7e685430faabf203120a0494",
+        "expected": "babedaf848ec2cd964768cc87cd6fbfd162c307c7e685430faabf203120a0494",
+        "link": "RoundTable module manifest: BuildProof",
+        "valid": true
+      },
+      {
+        "actual": "e41e53bcb12363fa19393003bbfbfe286bccf04d472203a82d601bb9b4a568de",
+        "expected": "e41e53bcb12363fa19393003bbfbfe286bccf04d472203a82d601bb9b4a568de",
+        "link": "RoundTable module manifest: ReleaseGateProof",
+        "valid": true
+      },
+      {
+        "actual": "e301b5127216d73cba9d15e5c6d6c0af03b05f01d47d431c70e049161a7e5a80",
+        "expected": "e301b5127216d73cba9d15e5c6d6c0af03b05f01d47d431c70e049161a7e5a80",
+        "link": "RoundTable module manifest: ArtifactBindingProof",
+        "valid": true
+      },
+      {
+        "actual": "38f8c7f237fddd90a12917f054acc505af200d681883832e5eedc4f5f82c937c",
+        "expected": "38f8c7f237fddd90a12917f054acc505af200d681883832e5eedc4f5f82c937c",
+        "link": "RoundTable module manifest: AttestationProof",
+        "valid": true
+      },
+      {
+        "actual": "1be16c83cf116b19e779c89f02cb184fda3e3517e7d0c4fc90d3745978108693",
+        "expected": "1be16c83cf116b19e779c89f02cb184fda3e3517e7d0c4fc90d3745978108693",
+        "link": "RoundTable module manifest: TransparencyProof",
+        "valid": true
+      },
+      {
+        "actual": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "expected": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "link": "RoundTable decision -> envelope",
+        "valid": true
+      },
+      {
+        "actual": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "expected": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "link": "PluginProof -> RoundTable decision",
+        "valid": true
+      },
+      {
+        "actual": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "expected": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "link": "PluginProof -> RoundTable envelope",
+        "valid": true
+      },
+      {
+        "actual": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "expected": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "link": "PluginProof combined -> RoundTable decision",
+        "valid": true
+      },
+      {
+        "actual": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "expected": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "link": "PolicyProof -> RoundTable decision",
+        "valid": true
+      },
+      {
+        "actual": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "expected": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "link": "PolicyProof -> RoundTable envelope",
+        "valid": true
+      },
+      {
+        "actual": "be07c13f0d21b4c853de26a6b90d019d40701f0e51b2fa65099e95d16dd2df41",
+        "expected": "be07c13f0d21b4c853de26a6b90d019d40701f0e51b2fa65099e95d16dd2df41",
+        "link": "PolicyProof -> PluginProof decision",
+        "valid": true
+      },
+      {
+        "actual": "97ced9d7895c033726108a05163d5cad142913d3996e7f7267d195e669eefc02",
+        "expected": "97ced9d7895c033726108a05163d5cad142913d3996e7f7267d195e669eefc02",
+        "link": "PolicyProof -> PluginProof evidence",
+        "valid": true
+      },
+      {
+        "actual": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "expected": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "link": "AuthorityProof -> RoundTable decision",
+        "valid": true
+      },
+      {
+        "actual": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "expected": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "link": "AuthorityProof -> RoundTable envelope",
+        "valid": true
+      },
+      {
+        "actual": "be07c13f0d21b4c853de26a6b90d019d40701f0e51b2fa65099e95d16dd2df41",
+        "expected": "be07c13f0d21b4c853de26a6b90d019d40701f0e51b2fa65099e95d16dd2df41",
+        "link": "AuthorityProof -> PluginProof decision",
+        "valid": true
+      },
+      {
+        "actual": "97ced9d7895c033726108a05163d5cad142913d3996e7f7267d195e669eefc02",
+        "expected": "97ced9d7895c033726108a05163d5cad142913d3996e7f7267d195e669eefc02",
+        "link": "AuthorityProof -> PluginProof evidence",
+        "valid": true
+      },
+      {
+        "actual": "9bec525404a072e052d9e6fe80a69ecb389bc39bbf5c0a754463962595736d96",
+        "expected": "9bec525404a072e052d9e6fe80a69ecb389bc39bbf5c0a754463962595736d96",
+        "link": "AuthorityProof -> PolicyProof decision",
+        "valid": true
+      },
+      {
+        "actual": "c198ac970190a058d28d0b240e987608bb6316296d81b172005712d370b8a91a",
+        "expected": "c198ac970190a058d28d0b240e987608bb6316296d81b172005712d370b8a91a",
+        "link": "AuthorityProof -> PolicyProof policy",
+        "valid": true
+      },
+      {
+        "actual": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "expected": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "link": "ExecutionProof -> RoundTable decision",
+        "valid": true
+      },
+      {
+        "actual": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "expected": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "link": "ExecutionProof -> RoundTable envelope",
+        "valid": true
+      },
+      {
+        "actual": "be07c13f0d21b4c853de26a6b90d019d40701f0e51b2fa65099e95d16dd2df41",
+        "expected": "be07c13f0d21b4c853de26a6b90d019d40701f0e51b2fa65099e95d16dd2df41",
+        "link": "ExecutionProof -> PluginProof decision",
+        "valid": true
+      },
+      {
+        "actual": "97ced9d7895c033726108a05163d5cad142913d3996e7f7267d195e669eefc02",
+        "expected": "97ced9d7895c033726108a05163d5cad142913d3996e7f7267d195e669eefc02",
+        "link": "ExecutionProof -> PluginProof evidence",
+        "valid": true
+      },
+      {
+        "actual": "9bec525404a072e052d9e6fe80a69ecb389bc39bbf5c0a754463962595736d96",
+        "expected": "9bec525404a072e052d9e6fe80a69ecb389bc39bbf5c0a754463962595736d96",
+        "link": "ExecutionProof -> PolicyProof decision",
+        "valid": true
+      },
+      {
+        "actual": "c198ac970190a058d28d0b240e987608bb6316296d81b172005712d370b8a91a",
+        "expected": "c198ac970190a058d28d0b240e987608bb6316296d81b172005712d370b8a91a",
+        "link": "ExecutionProof -> PolicyProof policy",
+        "valid": true
+      },
+      {
+        "actual": "5f84208f17f925331443da33487dcaa52446bbf304b231ffea0c97b49133c0a5",
+        "expected": "5f84208f17f925331443da33487dcaa52446bbf304b231ffea0c97b49133c0a5",
+        "link": "ExecutionProof -> AuthorityProof decision",
+        "valid": true
+      },
+      {
+        "actual": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "expected": "0340405996118087715fbff601e2d0d66a3a849c8b4bd8027d3154d9f0956c4f",
+        "link": "BoundaryProof -> RoundTable decision",
+        "valid": true
+      },
+      {
+        "actual": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "expected": "7508005e35e85dce6400168423ad9e49d5cc5b214c65890684e0fbc99841fb4d",
+        "link": "BoundaryProof -> RoundTable envelope",
+        "valid": true
+      },
+      {
+        "actual": "be07c13f0d21b4c853de26a6b90d019d40701f0e51b2fa65099e95d16dd2df41",
+        "expected": "be07c13f0d21b4c853de26a6b90d019d40701f0e51b2fa65099e95d16dd2df41",
+        "link": "BoundaryProof -> PluginProof decision",
+        "valid": true
+      },
+      {
+        "actual": "97ced9d7895c033726108a05163d5cad142913d3996e7f7267d195e669eefc02",
+        "expected": "97ced9d7895c033726108a05163d5cad142913d3996e7f7267d195e669eefc02",
+        "link": "BoundaryProof -> PluginProof evidence",
+        "valid": true
+      },
+      {
+        "actual": "9bec525404a072e052d9e6fe80a69ecb389bc39bbf5c0a754463962595736d96",
+        "expected": "9bec525404a072e052d9e6fe80a69ecb389bc39bbf5c0a754463962595736d96",
+        "link": "BoundaryProof -> PolicyProof decision",
+        "valid": true
+      },
+      {
+        "actual": "c198ac970190a058d28d0b240e987608bb6316296d81b172005712d370b8a91a",
+        "expected": "c198ac970190a058d28d0b240e987608bb6316296d81b172005712d370b8a91a",
+        "link": "BoundaryProof -> PolicyProof policy",
+        "valid": true
+      },
+      {
+        "actual": "5f84208f17f925331443da33487dcaa52446bbf304b231ffea0c97b49133c0a5",
+        "expected": "5f84208f17f925331443da33487dcaa52446bbf304b231ffea0c97b49133c0a5",
+        "link": "BoundaryProof -> AuthorityProof decision",
+        "valid": true
+      },
+      {
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "link": "TrustAnchorProof decision -> authorityproof",
+        "valid": true
+      },
+      {
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "link": "TrustAnchorProof decision -> boundaryproof",
+        "valid": true
+      },
+      {
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "link": "TrustAnchorProof decision -> executionproof",
+        "valid": true
+      },
+      {
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "link": "TrustAnchorProof decision -> policyproof",
+        "valid": true
+      },
+      {
+        "actual": "62a7ba4c07638ff4c0b4b88c671542309cc06ef3edabf0511a9a57dbdf627562",
+        "expected": "62a7ba4c07638ff4c0b4b88c671542309cc06ef3edabf0511a9a57dbdf627562",
+        "link": "WitnessProof file digest -> AuthorityProof",
+        "valid": true
+      },
+      {
+        "actual": "c15c04589635f9d30b9025623648da826ffd6fc7f815604d09447f214ab75758",
+        "expected": "c15c04589635f9d30b9025623648da826ffd6fc7f815604d09447f214ab75758",
+        "link": "WitnessProof file digest -> BoundaryProof",
+        "valid": true
+      },
+      {
+        "actual": "1b58e6d006db3053583dfce6eca149b7fe89fb42bf38ec423aa912f42f9c7c28",
+        "expected": "1b58e6d006db3053583dfce6eca149b7fe89fb42bf38ec423aa912f42f9c7c28",
+        "link": "WitnessProof file digest -> ExecutionProof",
+        "valid": true
+      },
+      {
+        "actual": "62a20000ffe3a7d07f1c8ee4beadb43a01ce294bfb063979e53750187332ac74",
+        "expected": "62a20000ffe3a7d07f1c8ee4beadb43a01ce294bfb063979e53750187332ac74",
+        "link": "WitnessProof file digest -> PolicyProof",
+        "valid": true
+      },
+      {
+        "actual": "2a9bc86456eb4574d83fbb630e762604608a9f822d2cbc40b3fab4dc14f52e4c",
+        "expected": "2a9bc86456eb4574d83fbb630e762604608a9f822d2cbc40b3fab4dc14f52e4c",
+        "link": "WitnessProof file digest -> TrustAnchorProof",
+        "valid": true
+      },
+      {
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "link": "WitnessProof verdict -> authorityproof",
+        "valid": true
+      },
+      {
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "link": "WitnessProof verdict -> boundaryproof",
+        "valid": true
+      },
+      {
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "link": "WitnessProof verdict -> executionproof",
+        "valid": true
+      },
+      {
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "link": "WitnessProof verdict -> policyproof",
+        "valid": true
+      },
+      {
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "link": "WitnessProof verdict -> trustanchorproof",
+        "valid": true
+      }
+    ],
+    "failed": [],
+    "valid": true
+  },
+  "execution_permitted": false,
+  "integrity_decision": "BLOCK",
+  "live_blockers": [
+    "RoundTable=BLOCK",
+    "PluginProof=BLOCK",
+    "PolicyProof=BLOCK",
+    "AuthorityProof=BLOCK",
+    "ExecutionProof=BLOCK",
+    "BoundaryProof=BLOCK",
+    "TrustAnchorProof=BLOCK",
+    "WitnessProof=BLOCK",
+    "ReleaseGateProof=BLOCK",
+    "ArtifactBindingProof=BLOCK",
+    "AttestationProof=BLOCK",
+    "TransparencyProof=BLOCK"
+  ],
+  "live_decisions": {
+    "ArtifactBindingProof": "BLOCK",
+    "AttestationProof": "BLOCK",
+    "AuthorityProof": "BLOCK",
+    "BoundaryProof": "BLOCK",
+    "ExecutionProof": "BLOCK",
+    "PluginProof": "BLOCK",
+    "PolicyProof": "BLOCK",
+    "ReleaseGateProof": "BLOCK",
+    "RoundTable": "BLOCK",
+    "TransparencyProof": "BLOCK",
+    "TrustAnchorProof": "BLOCK",
+    "WitnessProof": "BLOCK"
+  },
+  "manifest_summary": {
+    "failed": [],
+    "files_checked": 438,
+    "repositories_present": 20,
+    "repositories_required": 20,
+    "valid": true
+  },
+  "overall_decision": "BLOCK",
+  "read_only": true,
+  "release_authorized": false,
+  "release_executed": false,
+  "repository_count": 20,
+  "repository_inventory": [
+    {
+      "checked": 12,
+      "errors": [],
+      "manifest_sha256": "3af9a23ab6110228fa5d7e9d34ae8927324bb1f62f4f56ec406ec9dccc99f6df",
+      "manifest_valid": true,
+      "name": "GateProof"
+    },
+    {
+      "checked": 20,
+      "errors": [],
+      "manifest_sha256": "c82b63f5c6783407db540790db6bedd9cc2ce8a1313d1aae7ca064401a07872b",
+      "manifest_valid": true,
+      "name": "TransportProof"
+    },
+    {
+      "checked": 23,
+      "errors": [],
+      "manifest_sha256": "fd67cfaf7d187e250f823970250b3395aec8b90e36caa5476bb7af144a7b821f",
+      "manifest_valid": true,
+      "name": "ApkProof"
+    },
+    {
+      "checked": 15,
+      "errors": [],
+      "manifest_sha256": "344063efedbf8af33f136e273479b1fcb138f050e0942753a222ffb7a7a66073",
+      "manifest_valid": true,
+      "name": "CommsProof"
+    },
+    {
+      "checked": 13,
+      "errors": [],
+      "manifest_sha256": "b660796952169577b744aac302ace33cf43f017bfd47bb100c89d5551406b046",
+      "manifest_valid": true,
+      "name": "IdentityProof"
+    },
+    {
+      "checked": 18,
+      "errors": [],
+      "manifest_sha256": "a0f5efbb87e9c5c12d0a5414017a6e26012ea055e0e5417ffcf3237d3a7f9dd0",
+      "manifest_valid": true,
+      "name": "SignProof"
+    },
+    {
+      "checked": 26,
+      "errors": [],
+      "manifest_sha256": "316399d2df3e208ac34593b63d9d9a778f2beadfaa88e59b86dd3bbb9d308d52",
+      "manifest_valid": true,
+      "name": "DependencyProof"
+    },
+    {
+      "checked": 30,
+      "errors": [],
+      "manifest_sha256": "babedaf848ec2cd964768cc87cd6fbfd162c307c7e685430faabf203120a0494",
+      "manifest_valid": true,
+      "name": "BuildProof"
+    },
+    {
+      "checked": 16,
+      "errors": [],
+      "manifest_sha256": "e41e53bcb12363fa19393003bbfbfe286bccf04d472203a82d601bb9b4a568de",
+      "manifest_valid": true,
+      "name": "ReleaseGateProof"
+    },
+    {
+      "checked": 23,
+      "errors": [],
+      "manifest_sha256": "e301b5127216d73cba9d15e5c6d6c0af03b05f01d47d431c70e049161a7e5a80",
+      "manifest_valid": true,
+      "name": "ArtifactBindingProof"
+    },
+    {
+      "checked": 20,
+      "errors": [],
+      "manifest_sha256": "38f8c7f237fddd90a12917f054acc505af200d681883832e5eedc4f5f82c937c",
+      "manifest_valid": true,
+      "name": "AttestationProof"
+    },
+    {
+      "checked": 24,
+      "errors": [],
+      "manifest_sha256": "1be16c83cf116b19e779c89f02cb184fda3e3517e7d0c4fc90d3745978108693",
+      "manifest_valid": true,
+      "name": "TransparencyProof"
+    },
+    {
+      "checked": 20,
+      "errors": [],
+      "manifest_sha256": "2fb7af6b6a8fcf084ab437deeb350a5bac2ee9673d5f59d3df965fd19daa4e40",
+      "manifest_valid": true,
+      "name": "RoundTable"
+    },
+    {
+      "checked": 24,
+      "errors": [],
+      "manifest_sha256": "266525c6a3e9177cc05cd12291a573aba298a653ee8c3c724a07078501ae0ce5",
+      "manifest_valid": true,
+      "name": "PluginProof"
+    },
+    {
+      "checked": 28,
+      "errors": [],
+      "manifest_sha256": "b8336aec885c86a8f2334bd87af1183653068c53e42c9b51028eb72108e80df9",
+      "manifest_valid": true,
+      "name": "PolicyProof"
+    },
+    {
+      "checked": 29,
+      "errors": [],
+      "manifest_sha256": "88b5d17219a07c24ae0c35f6413ab936411c88fa02b35de56c266e3f9f13b50d",
+      "manifest_valid": true,
+      "name": "AuthorityProof"
+    },
+    {
+      "checked": 26,
+      "errors": [],
+      "manifest_sha256": "7d9be07a13da284f3ef341caf62c9d5a567f8847793b1ff98ce4446c10310155",
+      "manifest_valid": true,
+      "name": "ExecutionProof"
+    },
+    {
+      "checked": 25,
+      "errors": [],
+      "manifest_sha256": "ff99ffe9881894768399f9a53162b8d61a27a297689c2e5549db79badce7406e",
+      "manifest_valid": true,
+      "name": "BoundaryProof"
+    },
+    {
+      "checked": 25,
+      "errors": [],
+      "manifest_sha256": "2b08cd481e1ad6f6c94abff65389624c422fe3c78ddb2a2700c0c5a8eb2431a0",
+      "manifest_valid": true,
+      "name": "TrustAnchorProof"
+    },
+    {
+      "checked": 21,
+      "errors": [],
+      "manifest_sha256": "3ecfd11fe05122292aee9471f0de78062a6ccb60915e35eb8c329f54162e7f56",
+      "manifest_valid": true,
+      "name": "WitnessProof"
+    }
+  ],
+  "schema": "ContinuityBundle/1",
+  "temporal_continuity": {
+    "errors": [],
+    "fresh": true,
+    "ordered": true,
+    "timestamps": [
+      {
+        "created_at": "2026-12-16T06:45:30.264169Z",
+        "repository": "ReleaseGateProof"
+      },
+      {
+        "created_at": "2026-12-16T06:50:18.475746Z",
+        "repository": "ArtifactBindingProof"
+      },
+      {
+        "created_at": "2026-12-16T06:54:43.149594Z",
+        "repository": "AttestationProof"
+      },
+      {
+        "created_at": "2026-12-16T07:00:17.403849Z",
+        "repository": "TransparencyProof"
+      },
+      {
+        "created_at": "2026-12-16T07:06:23.805279Z",
+        "repository": "RoundTable"
+      },
+      {
+        "created_at": "2026-12-16T07:16:14.200464Z",
+        "repository": "PluginProof"
+      },
+      {
+        "created_at": "2026-12-16T07:24:32.261639Z",
+        "repository": "PolicyProof"
+      },
+      {
+        "created_at": "2026-12-16T07:33:33.671641Z",
+        "repository": "AuthorityProof"
+      },
+      {
+        "created_at": "2026-12-16T07:41:17.575295Z",
+        "repository": "ExecutionProof"
+      },
+      {
+        "created_at": "2026-12-16T07:48:57.044186Z",
+        "repository": "BoundaryProof"
+      },
+      {
+        "created_at": "2026-12-16T07:58:28.151665Z",
+        "repository": "TrustAnchorProof"
+      },
+      {
+        "created_at": "2026-12-16T08:03:25.141661Z",
+        "repository": "WitnessProof"
+      }
+    ],
+    "valid": true
+  },
+  "version": 1
+}
